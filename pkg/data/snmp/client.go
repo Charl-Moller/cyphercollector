@@ -214,6 +214,11 @@ func (c *Client) Target() string {
 	return c.snmpClient.Target
 }
 
+// GetSNMPClient returns the underlying gosnmp client
+func (c *Client) GetSNMPClient() *gosnmp.GoSNMP {
+	return c.snmpClient
+}
+
 // Walk selects how to gather data based on the SNMP version and a custom flag
 func (c *Client) Walk(rootOid string, walkFn gosnmp.WalkFunc) error {
 	if c.snmpClient.Version == gosnmp.Version1 || c.DisableBulk {

@@ -224,6 +224,10 @@ func (dbc *DatabaseCfg) UpdateSnmpDeviceCfg(id string, dev SnmpDeviceCfg) (int64
 			IDMGroupCfg: mg,
 		}
 		newmg, err = session.Insert(&mgstruct)
+		if err != nil {
+			session.Rollback()
+			return 0, fmt.Errorf("Error inserting measurement group %s for device %s: %s", mg, dev.ID, err)
+		}
 	}
 	// Filters
 	for _, mf := range dev.MeasFilters {
@@ -232,6 +236,10 @@ func (dbc *DatabaseCfg) UpdateSnmpDeviceCfg(id string, dev SnmpDeviceCfg) (int64
 			IDFilter:  mf,
 		}
 		newft, err = session.Insert(&mfstruct)
+		if err != nil {
+			session.Rollback()
+			return 0, fmt.Errorf("Error inserting filter %s for device %s: %s", mf, dev.ID, err)
+		}
 	}
 	affected, err = session.Where("id='" + id + "'").UseBool().AllCols().Update(dev)
 
