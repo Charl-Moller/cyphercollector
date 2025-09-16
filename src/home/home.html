@@ -27,6 +27,9 @@
                     <a role="button" href="javascript:void(0);" (click)="link('./#/docs')" >API</a>
                 </li>
                 <li class="active">
+                    <a role="button" href="javascript:void(0);" (click)="showAIAssistant()" >🤖 AI Assistant</a>
+                </li>
+                <li class="active">
                     <a role="button" class="glyphicon glyphicon-info-sign" (click)="showAboutModal()"></a>
                 </li>
                 <li class="active">
@@ -71,6 +74,9 @@
                 </li>
                 <li>
                     <span class="title-menu"><i class="glyphicon glyphicon-question-sign" style="padding-right: 8px"></i>Others</span>
+                </li>
+                <li>
+                    <a role="button" (click)="showAIAssistant()" [ngClass]="item_type === 'ai-assistant' ? 'active-menu' : ''">🤖 AI Assistant</a>
                 </li>
                 <li>
                     <a href="javascript:void(0);" role="button" (click)="link('./#/docs')" >API</a>
@@ -123,6 +129,143 @@
                             </ng-template>
                             <ng-template ngSwitchCase="varcatalog">
                               <varcatalog></varcatalog>
+                            </ng-template>
+                            <ng-template ngSwitchCase="ai-assistant">
+                              <div class="ai-assistant-fullscreen" style="position: fixed; top: 51px; left: 0; right: 0; bottom: 0; background: #fff; z-index: 999; display: flex; flex-direction: column;" [ngStyle]="mode === true ? {'padding-left': '0px'} : {'padding-left' : '215px'}">
+                                <div class="panel-heading" style="background: #f5f5f5; border-bottom: 1px solid #ddd; padding: 15px; flex-shrink: 0;">
+                                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <h3 class="panel-title" style="margin: 0;">🤖 AI Network Assistant</h3>
+                                    
+                                    <!-- Quick Actions in Top Banner -->
+                                    <div class="quick-actions-banner" style="display: flex; gap: 8px; flex: 1; justify-content: center; margin: 0 20px;">
+                                      <button class="btn btn-xs btn-primary" 
+                                              (click)="quickMessage('Analyze my current SNMP device configurations and suggest optimizations')"
+                                              [disabled]="isLoading || !aiConnected"
+                                              title="Analyze Configuration">
+                                        🔍 Analyze
+                                      </button>
+                                      <button class="btn btn-xs btn-success" 
+                                              (click)="quickMessage('Help me discover new devices in my network using SNMP scanning')"
+                                              [disabled]="isLoading || !aiConnected"
+                                              title="Network Discovery">
+                                        📡 Discover
+                                      </button>
+                                      <button class="btn btn-xs btn-warning" 
+                                              (click)="quickMessage('I have issues with SNMP monitoring. Help me troubleshoot')"
+                                              [disabled]="isLoading || !aiConnected"
+                                              title="Troubleshoot Issues">
+                                        🔧 Troubleshoot
+                                      </button>
+                                      <button class="btn btn-xs btn-info" 
+                                              (click)="quickMessage('Show me the best OIDs for monitoring network devices')"
+                                              [disabled]="isLoading || !aiConnected"
+                                              title="OID Recommendations">
+                                        📊 OIDs
+                                      </button>
+                                    </div>
+                                    
+                                    <!-- Status and Controls -->
+                                    <div style="display: flex; align-items: center; gap: 10px;">
+                                      <button class="btn btn-xs btn-default" (click)="createNewChat()" title="New Chat">
+                                        <i class="fa fa-plus"></i> New
+                                      </button>
+                                      <button class="btn btn-xs btn-default" (click)="showChatHistory = !showChatHistory" title="Chat History">
+                                        <i class="fa fa-history"></i> History
+                                      </button>
+                                      <small>{{aiStatus}}</small>
+                                      <span class="label" [ngClass]="aiConnected ? 'label-success' : 'label-danger'">
+                                        {{aiConnected ? 'Connected' : 'Disconnected'}}
+                                      </span>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="panel-body" style="flex: 1; display: flex; padding: 0; overflow: hidden;">
+                                  <div class="main-chat-area" style="flex: 1; display: flex; flex-direction: column;">
+                                    <div class="chat-container" style="flex: 1; overflow-y: auto; border: 1px solid #ddd; padding: 20px; margin: 15px; background: #fafafa; border-radius: 8px;" #chatContainer>
+                                      <div *ngFor="let msg of currentChatMessages; trackBy: trackByMessageId" class="chat-message" [ngClass]="msg.sender === 'user' ? 'text-right' : 'text-left'" style="margin-bottom: 15px;">
+                                        <div class="message-bubble" [ngClass]="msg.sender === 'user' ? 'user-message' : 'ai-message'" 
+                                             style="display: inline-block; max-width: 70%; padding: 12px 16px; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                                          <strong>{{msg.sender === 'user' ? 'You' : '🤖 AI'}}:</strong><br>
+                                          <span [innerHTML]="formatMessage(msg.text)"></span>
+                                          <div class="message-time" style="font-size: 0.8em; color: #666; margin-top: 5px;">
+                                            {{msg.timestamp | date:'HH:mm:ss'}}
+                                          </div>
+                                        </div>
+                                      </div>
+                                      <div *ngIf="isLoading" class="text-left" style="margin-bottom: 15px;">
+                                        <div class="ai-message" style="display: inline-block; padding: 12px 16px; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                                          <strong>🤖 AI:</strong> <i class="fa fa-spinner fa-spin"></i> Thinking...
+                                        </div>
+                                      </div>
+                                    </div>
+                                    
+                                    <!-- Input Area -->
+                                    <div class="input-area" style="padding: 15px; border-top: 1px solid #ddd; background: #fff;">
+                                      <div style="display: flex; align-items: stretch; border-radius: 20px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                                        <textarea class="form-control message-input-textarea" 
+                                                 [(ngModel)]="currentMessage" 
+                                                 (keydown)="onTextareaKeyDown($event)"
+                                                 [disabled]="isLoading || !aiConnected"
+                                                 placeholder="Ask me about your network monitoring..."
+                                                 style="resize: none; min-height: 38px; max-height: 200px; overflow-y: auto; border-radius: 20px 0 0 20px; border: 1px solid #ccc; border-right: none; flex: 1; margin: 0;"
+                                                 #messageTextarea></textarea>
+                                        <button class="btn btn-default" 
+                                                (click)="clearChat()"
+                                                [disabled]="isLoading"
+                                                style="min-height: 38px; border-radius: 0; border: 1px solid #ccc; border-left: none; border-right: none; width: 45px; padding: 0; display: flex; align-items: center; justify-content: center; font-size: 12px;"
+                                                title="Clear Current Chat">
+                                          <span class="glyphicon glyphicon-trash" style="font-size: 14px;"></span>
+                                        </button>
+                                        <button class="btn btn-primary" 
+                                                (click)="sendMessage()"
+                                                [disabled]="isLoading || !aiConnected || !currentMessage.trim()"
+                                                style="min-height: 38px; border-radius: 0 20px 20px 0; border: 1px solid #007cba; border-left: none; width: 60px; padding: 0; display: flex; align-items: center; justify-content: center; font-size: 12px;">
+                                          <span class="glyphicon glyphicon-send" style="font-size: 14px;"></span>
+                                        </button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  
+                                  <!-- Chat History Sidebar (Right) -->
+                                  <div class="chat-history-sidebar" *ngIf="showChatHistory" style="width: 300px; border-left: 1px solid #ddd; background: #fafafa; padding: 15px; overflow-y: auto; flex-shrink: 0;">
+                                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                                      <h5 style="margin: 0;">Chat History</h5>
+                                      <button class="btn btn-xs btn-default" (click)="showChatHistory = false" title="Close History">
+                                        <i class="fa fa-times"></i>
+                                      </button>
+                                    </div>
+                                    
+                                    <div class="chat-session-list">
+                                      <div *ngFor="let session of chatSessions; trackBy: trackBySessionId" 
+                                           class="chat-session-item" 
+                                           [ngClass]="{'active': session.id === currentChatSessionId}"
+                                           (click)="loadChatSession(session.id)"
+                                           style="padding: 12px; margin-bottom: 8px; border-radius: 8px; cursor: pointer; border: 1px solid #e3e3e3; background: #fff; transition: all 0.2s ease;">
+                                        <div style="font-weight: bold; font-size: 13px; margin-bottom: 4px; line-height: 1.3;">{{session.title || 'New Chat'}}</div>
+                                        <div style="font-size: 11px; color: #666; margin-bottom: 2px;">{{session.lastMessage | date:'MM/dd HH:mm'}}</div>
+                                        <div style="font-size: 10px; color: #999;">{{session.messageCount}} messages</div>
+                                      </div>
+                                      <div *ngIf="chatSessions.length === 0" style="text-align: center; color: #999; font-style: italic; padding: 20px;">
+                                        No chat history yet
+                                      </div>
+                                    </div>
+                                    
+                                    <!-- AI Status in Sidebar -->
+                                    <hr>
+                                    <h6>AI Status</h6>
+                                    <div class="well well-sm" style="font-size: 11px; padding: 8px;">
+                                      <div><strong>Provider:</strong> {{aiDetails.provider || 'Unknown'}}</div>
+                                      <div><strong>Model:</strong> {{aiDetails.model || 'Unknown'}}</div>
+                                      <div><strong>Tools:</strong> {{aiDetails.tools_loaded || 0}}</div>
+                                      <div><strong>Endpoint:</strong> {{aiDetails.azure_endpoint ? 'Azure OpenAI' : 'Standard'}}</div>
+                                    </div>
+                                    
+                                    <button class="btn btn-default btn-xs btn-block" (click)="refreshAIStatus()">
+                                      <i class="fa fa-refresh"></i> Refresh Status
+                                    </button>
+                                  </div>
+                                </div>
+                              </div>
                             </ng-template>
                             <ng-template ngSwitchDefault>DEFAULT</ng-template>
                         </p>

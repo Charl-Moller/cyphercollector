@@ -3,6 +3,7 @@ import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { RouterModule } from '@angular/router';
 import { HttpModule } from '@angular/http';
+import { HttpClientModule } from '@angular/common/http';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { CoreModule } from './core/core.module';
 
@@ -64,6 +65,9 @@ import { BlockUIComponent } from './common/blockui/blockui-component';
 import { SpinnerComponent } from './common/spinner';
 //swagger
 import { SwaggerUiComponent} from './swagger-ui/swagger-ui.component';
+//ai-assistant
+//import { AiChatComponent } from './app/ai-assistant/ai-chat.component';
+//import { AiAssistantService } from './app/ai-assistant/ai-assistant.service';
 
 @NgModule({
   bootstrap: [App],
@@ -98,11 +102,13 @@ import { SwaggerUiComponent} from './swagger-ui/swagger-ui.component';
     Home,
     Login,
     App,
+    //AiChatComponent,
   ],
   imports: [
     CoreModule,
     CustomPipesModule,
     HttpModule,
+    HttpClientModule,
     BrowserModule,
     FormsModule,
     ReactiveFormsModule,
@@ -121,7 +127,8 @@ import { SwaggerUiComponent} from './swagger-ui/swagger-ui.component';
     WindowRef,
     ExportServiceCfg,
     ValidationService,
-    BlockUIService
+    BlockUIService,
+    //AiAssistantService
   ],
   entryComponents: [BlockUIComponent],
   exports: [SwaggerUiComponent]

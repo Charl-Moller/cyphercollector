@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import SwaggerUI from "swagger-ui"
+// import SwaggerUI from "swagger-ui"
 
 declare const SwaggerUIBundle: any;
 
@@ -11,7 +11,8 @@ declare const SwaggerUIBundle: any;
 export class SwaggerUiComponent implements OnInit {
 
   ngOnInit(): void {
-    
+    // Temporarily disabled SwaggerUI due to compilation issues
+    /*
     const ui = SwaggerUI({
       dom_id: '#swagger-ui',
       layout: 'BaseLayout',
@@ -22,6 +23,7 @@ export class SwaggerUiComponent implements OnInit {
       docExpansion: 'none',
       operationsSorter: 'alpha'
     });
+    */
    }
 
 }

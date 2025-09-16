@@ -201,6 +201,8 @@ func WebServer(publicPath string, httpListen string, cfg *config.HTTPConfig, id 
 
 	NewAPIRtDevice(m)
 
+	NewAPIOpenAIAgent(m)
+
 	// Begin server
 
 	var listen string
