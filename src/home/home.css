@@ -1,0 +1,228 @@
+.body {
+ background-color: #C1BFBF;
+}
+
+/* AI Assistant Chat Styles */
+.chat-container {
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+
+.user-message {
+  background-color: #007cba;
+  color: white;
+  margin-left: 30%;
+}
+
+.ai-message {
+  background-color: #e9ecef;
+  color: #333;
+  margin-right: 30%;
+}
+
+.message-bubble {
+  border-radius: 18px !important;
+  word-wrap: break-word;
+}
+
+.chat-message.text-right .message-bubble {
+  background-color: #007cba;
+  color: white;
+}
+
+.chat-message.text-left .message-bubble {
+  background-color: #e9ecef;
+  color: #333;
+}
+
+.chat-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.chat-container::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.chat-container::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Full-screen AI Assistant Styles */
+.ai-assistant-fullscreen {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.chat-history-sidebar {
+  background: #fafafa !important;
+}
+
+.chat-history-sidebar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.chat-history-sidebar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.chat-history-sidebar::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 2px;
+}
+
+.chat-session-item {
+  transition: all 0.2s ease;
+}
+
+.chat-session-item:hover {
+  background: #f0f0f0 !important;
+  border-color: #007cba !important;
+}
+
+.chat-session-item.active {
+  background: #e3f2fd !important;
+  border-color: #007cba !important;
+  border-width: 2px;
+}
+
+/* Textarea auto-resize styles */
+.message-input-textarea {
+  resize: none;
+  transition: height 0.1s ease;
+  line-height: 1.4;
+  font-family: inherit;
+}
+
+.message-input-textarea:focus {
+  border-color: #007cba;
+  box-shadow: 0 0 0 0.2rem rgba(0, 124, 186, 0.25);
+}
+
+/* Enhanced message styling */
+.main-chat-area .chat-container {
+  border-radius: 8px;
+  background: #ffffff !important;
+}
+
+/* Button improvements */
+.chat-history-controls .btn {
+  margin-left: 5px;
+}
+
+/* Flexbox layout adjustments */
+.ai-assistant-fullscreen .row {
+  height: 100%;
+}
+
+/* Quick Actions Banner */
+.quick-actions-banner .btn {
+  font-size: 11px;
+  padding: 4px 8px;
+  white-space: nowrap;
+}
+
+.quick-actions-banner .btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  transition: transform 0.2s ease;
+}
+
+/* Enhanced Input Area */
+.input-area .message-input-textarea {
+  outline: none;
+  box-shadow: none;
+}
+
+.input-area .message-input-textarea:focus {
+  border-color: #007cba;
+  box-shadow: none;
+  outline: none;
+}
+
+.input-area .btn:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+/* Enhanced message bubbles */
+.main-chat-area .chat-container .message-bubble {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: box-shadow 0.2s ease;
+}
+
+.main-chat-area .chat-container .message-bubble:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+/* Markdown formatting styles */
+.main-chat-area .chat-container .bullet-item::before {
+  content: "•";
+  color: #007cba;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.main-chat-area .chat-container h1,
+.main-chat-area .chat-container h2, 
+.main-chat-area .chat-container h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.main-chat-area .chat-container hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 2px solid #ddd;
+}
+
+.main-chat-area .chat-container code {
+  background: #f4f4f4;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: Monaco, Consolas, monospace;
+  font-size: 13px;
+  color: #d73502;
+}
+
+.main-chat-area .chat-container .numbered-item {
+  margin: 10px 0;
+  padding-left: 5px;
+}
+
+/* Right-side chat history */
+.chat-history-sidebar {
+  border-left: 2px solid #e9ecef !important;
+  box-shadow: -2px 0 8px rgba(0,0,0,0.05);
+}
+
+.chat-history-sidebar h5, .chat-history-sidebar h6 {
+  color: #495057;
+  font-weight: 600;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .quick-actions-banner {
+    display: none !important;
+  }
+  
+  .chat-history-sidebar {
+    width: 250px !important;
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    z-index: 1000;
+    box-shadow: -4px 0 12px rgba(0,0,0,0.15);
+  }
+  
+  .main-chat-area {
+    margin-right: 0 !important;
+  }
+}

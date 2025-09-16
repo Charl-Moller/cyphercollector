@@ -1,0 +1,226 @@
+[Macaron] 2025-09-15 17:02:22: Started GET /api/cfg/health for [::1]
+[Macaron] [1;31m2025-09-15 17:02:22: Completed GET /api/cfg/health 404 Not Found in 129.904µs[0m
+[Macaron] 2025-09-15 17:02:29: Started GET /api/cfg/metric/ for [::1]
+[Macaron] [4;31m2025-09-15 17:02:29: Completed GET /api/cfg/metric/ 403 Forbidden in 227.136µs[0m
+[Macaron] 2025-09-15 17:02:37: Started POST /api/openai/chat for [::1]
+[Macaron] [1;31m2025-09-15 17:02:37: Completed POST /api/openai/chat 404 Not Found in 80.21µs[0m
+[Macaron] 2025-09-15 17:02:54: Started GET /api/ai/openai/health for [::1]
+[Macaron] [1;32m2025-09-15 17:02:54: Completed GET /api/ai/openai/health 200 OK in 156.915µs[0m
+[Macaron] 2025-09-15 17:03:01: Started GET /api/ai/openai/tools for [::1]
+[Macaron] [1;32m2025-09-15 17:03:01: Completed GET /api/ai/openai/tools 200 OK in 673.53µs[0m
+[Macaron] 2025-09-15 17:03:14: Started POST /api/ai/openai/chat for [::1]
+[Macaron] [1;32m2025-09-15 17:03:29: Completed POST /api/ai/openai/chat 200 OK in 14.738978185s[0m
+[Macaron] 2025-09-15 17:03:36: Started POST /api/ai/openai/chat for [::1]
+[Macaron] [1;32m2025-09-15 17:03:39: Completed POST /api/ai/openai/chat 200 OK in 3.057845862s[0m
+[Macaron] 2025-09-15 17:12:35: Started GET /api/cfg/measurement for 127.0.0.1
+[Macaron] [4;31m2025-09-15 17:12:35: Completed GET /api/cfg/measurement 403 Forbidden in 142.467µs[0m
+[Macaron] 2025-09-15 17:12:35: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:12:35: Completed GET /api/rt/agent/info/version/ 200 OK in 97.502µs[0m
+[Macaron] 2025-09-15 17:12:42: Started POST /login for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:12:42: Completed POST /login 200 OK in 140.152µs[0m
+[Macaron] 2025-09-15 17:12:42: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:12:42: Completed GET /api/rt/agent/info/version/ 200 OK in 89.127µs[0m
+[Macaron] 2025-09-15 17:12:42: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:12:42: Completed GET /api/ai/openai/health 200 OK in 86.672µs[0m
+[Macaron] 2025-09-15 17:12:42: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:12:42: Completed GET /api/rt/device/info 200 OK in 143.158µs[0m
+[Macaron] 2025-09-15 17:12:57: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:12:57: Completed GET /api/rt/device/info 200 OK in 111.528µs[0m
+[Macaron] 2025-09-15 17:13:06: Started GET /api/cfg/snmpdevice/41.171.64.1 for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:13:06: Completed GET /api/cfg/snmpdevice/41.171.64.1 200 OK in 489.737µs[0m
+[Macaron] 2025-09-15 17:13:06: Started POST /api/rt/agent/snmpconsole/ping/ for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:13:06: Completed POST /api/rt/agent/snmpconsole/ping/ 200 OK in 2.381889ms[0m
+[Macaron] 2025-09-15 17:13:36: Started GET /api/cfg/oidcondition for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:13:36: Completed GET /api/cfg/oidcondition 200 OK in 279.272µs[0m
+[Macaron] 2025-09-15 17:14:34: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:14:37: Completed POST /api/ai/openai/chat 200 OK in 3.715857546s[0m
+[Macaron] 2025-09-15 17:16:15: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:16:26: Completed POST /api/ai/openai/chat 200 OK in 11.010207259s[0m
+[Macaron] 2025-09-15 17:17:37: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:17:41: Completed POST /api/ai/openai/chat 200 OK in 3.789908118s[0m
+[Macaron] 2025-09-15 17:18:01: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:18:15: Completed POST /api/ai/openai/chat 200 OK in 13.843431743s[0m
+[Macaron] 2025-09-15 17:18:20: Started GET /api/cfg/metric for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:18:20: Completed GET /api/cfg/metric 200 OK in 559.13µs[0m
+[Macaron] 2025-09-15 17:20:58: Started GET /api/ai/openai/health for [::1]
+[Macaron] [1;32m2025-09-15 17:20:58: Completed GET /api/ai/openai/health 200 OK in 316.253µs[0m
+[Macaron] 2025-09-15 17:29:22: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:29:25: Completed POST /api/ai/openai/chat 200 OK in 2.681419684s[0m
+[Macaron] 2025-09-15 17:30:23: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:30:39: Completed POST /api/ai/openai/chat 200 OK in 16.401166044s[0m
+[Macaron] 2025-09-15 17:31:00: Started GET /api/cfg/metric for 127.0.0.1
+[Macaron] [4;31m2025-09-15 17:31:00: Completed GET /api/cfg/metric 403 Forbidden in 171.721µs[0m
+[Macaron] 2025-09-15 17:31:00: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:31:00: Completed GET /api/rt/agent/info/version/ 200 OK in 120.847µs[0m
+[Macaron] 2025-09-15 17:31:09: Started POST /login for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:31:09: Completed POST /login 200 OK in 160.14µs[0m
+[Macaron] 2025-09-15 17:31:09: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:31:09: Completed GET /api/rt/agent/info/version/ 200 OK in 99.807µs[0m
+[Macaron] 2025-09-15 17:31:09: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:31:09: Completed GET /api/ai/openai/health 200 OK in 100.949µs[0m
+[Macaron] 2025-09-15 17:31:09: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:31:09: Completed GET /api/rt/device/info 200 OK in 202.73µs[0m
+[Macaron] 2025-09-15 17:31:17: Started GET /api/cfg/metric for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:31:17: Completed GET /api/cfg/metric 200 OK in 775.602µs[0m
+[Macaron] 2025-09-15 17:39:54: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:39:54: Completed GET /api/rt/agent/info/version/ 200 OK in 153.938µs[0m
+[Macaron] 2025-09-15 17:39:54: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:39:54: Completed GET /api/ai/openai/health 200 OK in 88.305µs[0m
+[Macaron] 2025-09-15 17:39:54: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:39:54: Completed GET /api/rt/device/info 200 OK in 154.329µs[0m
+[Macaron] 2025-09-15 17:40:21: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:40:23: Completed POST /api/ai/openai/chat 200 OK in 2.433211085s[0m
+[Macaron] 2025-09-15 17:55:15: Started GET /api/cfg/customfilter for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:55:15: Completed GET /api/cfg/customfilter 200 OK in 322.645µs[0m
+[Macaron] 2025-09-15 17:55:20: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] 2025-09-15 17:55:20: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:55:20: Completed GET /api/rt/agent/info/version/ 200 OK in 82.575µs[0m
+[Macaron] [1;32m2025-09-15 17:55:20: Completed GET /api/ai/openai/health 200 OK in 138.911µs[0m
+[Macaron] 2025-09-15 17:55:21: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:55:21: Completed GET /api/rt/device/info 200 OK in 105.618µs[0m
+[Macaron] 2025-09-15 17:58:21: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] 2025-09-15 17:58:21: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:58:21: Completed GET /api/ai/openai/health 200 OK in 168.224µs[0m
+[Macaron] [1;32m2025-09-15 17:58:21: Completed GET /api/rt/agent/info/version/ 200 OK in 91.802µs[0m
+[Macaron] 2025-09-15 17:58:21: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:58:21: Completed GET /api/rt/device/info 200 OK in 121.899µs[0m
+[Macaron] 2025-09-15 17:58:31: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] 2025-09-15 17:58:31: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:58:31: Completed GET /api/rt/agent/info/version/ 200 OK in 122.93µs[0m
+[Macaron] [1;32m2025-09-15 17:58:31: Completed GET /api/ai/openai/health 200 OK in 83.737µs[0m
+[Macaron] 2025-09-15 17:58:31: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-15 17:58:31: Completed GET /api/rt/device/info 200 OK in 112.41µs[0m
+[Macaron] 2025-09-16 09:06:47: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:06:47: Completed GET /api/rt/agent/info/version/ 200 OK in 124.493µs[0m
+[Macaron] 2025-09-16 09:06:47: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:06:47: Completed GET /api/ai/openai/health 200 OK in 89.808µs[0m
+[Macaron] 2025-09-16 09:06:47: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [4;31m2025-09-16 09:06:47: Completed GET /api/rt/device/info 403 Forbidden in 87.283µs[0m
+[Macaron] 2025-09-16 09:06:47: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:06:47: Completed GET /api/rt/agent/info/version/ 200 OK in 66.485µs[0m
+[Macaron] 2025-09-16 09:06:56: Started POST /login for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:06:56: Completed POST /login 200 OK in 329.474µs[0m
+[Macaron] 2025-09-16 09:06:56: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:06:56: Completed GET /api/rt/agent/info/version/ 200 OK in 98.594µs[0m
+[Macaron] 2025-09-16 09:06:56: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:06:56: Completed GET /api/ai/openai/health 200 OK in 83.907µs[0m
+[Macaron] 2025-09-16 09:06:56: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:06:56: Completed GET /api/rt/device/info 200 OK in 113.362µs[0m
+[Macaron] 2025-09-16 09:40:42: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] 2025-09-16 09:40:42: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:40:42: Completed GET /api/rt/agent/info/version/ 200 OK in 110.807µs[0m
+[Macaron] [1;32m2025-09-16 09:40:42: Completed GET /api/ai/openai/health 200 OK in 102.743µs[0m
+[Macaron] 2025-09-16 09:40:42: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:40:42: Completed GET /api/rt/device/info 200 OK in 115.556µs[0m
+[Macaron] 2025-09-16 09:43:59: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:43:59: Completed GET /api/rt/agent/info/version/ 200 OK in 120.867µs[0m
+[Macaron] 2025-09-16 09:43:59: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:43:59: Completed GET /api/ai/openai/health 200 OK in 97.803µs[0m
+[Macaron] 2025-09-16 09:43:59: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:43:59: Completed GET /api/rt/device/info 200 OK in 131.337µs[0m
+[Macaron] 2025-09-16 09:44:13: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 09:44:15: Completed POST /api/ai/openai/chat 200 OK in 2.419586928s[0m
+[Macaron] 2025-09-16 11:40:19: Started GET /api/cfg/metric for 127.0.0.1
+[Macaron] [4;31m2025-09-16 11:40:19: Completed GET /api/cfg/metric 403 Forbidden in 149.19µs[0m
+[Macaron] 2025-09-16 11:40:19: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-16 11:40:19: Completed GET /api/rt/agent/info/version/ 200 OK in 89.978µs[0m
+[Macaron] 2025-09-16 11:40:27: Started POST /login for 127.0.0.1
+[Macaron] [1;32m2025-09-16 11:40:27: Completed POST /login 200 OK in 149.79µs[0m
+[Macaron] 2025-09-16 11:40:27: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-16 11:40:27: Completed GET /api/rt/agent/info/version/ 200 OK in 89.277µs[0m
+[Macaron] 2025-09-16 11:40:27: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] [1;32m2025-09-16 11:40:27: Completed GET /api/ai/openai/health 200 OK in 95.579µs[0m
+[Macaron] 2025-09-16 11:40:27: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-16 11:40:27: Completed GET /api/rt/device/info 200 OK in 115.447µs[0m
+[Macaron] 2025-09-16 11:40:35: Started GET /api/cfg/metric for 127.0.0.1
+[Macaron] [1;32m2025-09-16 11:40:35: Completed GET /api/cfg/metric 200 OK in 672.168µs[0m
+[Macaron] 2025-09-16 11:40:44: Started GET /api/cfg/measurement for 127.0.0.1
+[Macaron] [1;32m2025-09-16 11:40:44: Completed GET /api/cfg/measurement 200 OK in 371.825µs[0m
+[Macaron] 2025-09-16 11:40:46: Started GET /api/cfg/metric for 127.0.0.1
+[Macaron] [1;32m2025-09-16 11:40:46: Completed GET /api/cfg/metric 200 OK in 673.36µs[0m
+[Macaron] 2025-09-16 11:40:56: Started GET /api/cfg/measgroup for 127.0.0.1
+[Macaron] [1;32m2025-09-16 11:40:56: Completed GET /api/cfg/measgroup 200 OK in 303.998µs[0m
+[Macaron] 2025-09-16 11:40:57: Started GET /api/cfg/measfilters for 127.0.0.1
+[Macaron] [1;32m2025-09-16 11:40:57: Completed GET /api/cfg/measfilters 200 OK in 227.135µs[0m
+[Macaron] 2025-09-16 11:41:02: Started GET /api/cfg/snmpdevice for 127.0.0.1
+[Macaron] [1;32m2025-09-16 11:41:02: Completed GET /api/cfg/snmpdevice 200 OK in 469.349µs[0m
+[Macaron] 2025-09-16 11:59:32: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 11:59:40: Completed POST /api/ai/openai/chat 200 OK in 8.562099903s[0m
+[Macaron] 2025-09-16 13:59:50: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:00:04: Completed POST /api/ai/openai/chat 200 OK in 13.547704924s[0m
+[Macaron] 2025-09-16 14:02:17: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:02:23: Completed POST /api/ai/openai/chat 200 OK in 5.32126302s[0m
+[Macaron] 2025-09-16 14:10:12: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:10:22: Completed POST /api/ai/openai/chat 200 OK in 10.554632826s[0m
+[Macaron] 2025-09-16 14:10:43: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:10:50: Completed POST /api/ai/openai/chat 200 OK in 6.397898565s[0m
+[Macaron] 2025-09-16 14:11:07: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:11:12: Completed POST /api/ai/openai/chat 200 OK in 4.905374167s[0m
+[Macaron] 2025-09-16 14:11:28: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:11:33: Completed POST /api/ai/openai/chat 200 OK in 4.970731831s[0m
+[Macaron] 2025-09-16 14:12:06: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:12:11: Completed POST /api/ai/openai/chat 200 OK in 5.133370634s[0m
+[Macaron] 2025-09-16 14:12:30: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:12:38: Completed POST /api/ai/openai/chat 200 OK in 8.439211503s[0m
+[Macaron] 2025-09-16 14:26:02: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:26:02: Completed GET /api/rt/agent/info/version/ 200 OK in 121.858µs[0m
+[Macaron] 2025-09-16 14:26:02: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:26:02: Completed GET /api/ai/openai/health 200 OK in 94.177µs[0m
+[Macaron] 2025-09-16 14:26:02: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [4;31m2025-09-16 14:26:02: Completed GET /api/rt/device/info 403 Forbidden in 119.113µs[0m
+[Macaron] 2025-09-16 14:26:02: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:26:02: Completed GET /api/rt/agent/info/version/ 200 OK in 100.178µs[0m
+[Macaron] 2025-09-16 14:26:10: Started POST /login for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:26:10: Completed POST /login 200 OK in 144.681µs[0m
+[Macaron] 2025-09-16 14:26:10: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:26:10: Completed GET /api/rt/agent/info/version/ 200 OK in 100.518µs[0m
+[Macaron] 2025-09-16 14:26:10: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:26:10: Completed GET /api/ai/openai/health 200 OK in 130.555µs[0m
+[Macaron] 2025-09-16 14:26:10: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:26:10: Completed GET /api/rt/device/info 200 OK in 114.104µs[0m
+[Macaron] 2025-09-16 14:31:38: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:31:41: Completed POST /api/ai/openai/chat 200 OK in 2.836782243s[0m
+[Macaron] 2025-09-16 14:31:51: Started GET /api/cfg/measurement for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:31:51: Completed GET /api/cfg/measurement 200 OK in 337.502µs[0m
+[Macaron] 2025-09-16 14:36:47: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:36:54: Completed POST /api/ai/openai/chat 200 OK in 7.254769436s[0m
+[Macaron] 2025-09-16 14:40:21: Started POST /api/ai/openai/chat for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:40:28: Completed POST /api/ai/openai/chat 200 OK in 6.395232573s[0m
+[Macaron] 2025-09-16 14:42:55: Started GET /api/cfg/snmpmetric for [::1]
+[Macaron] [1;31m2025-09-16 14:42:55: Completed GET /api/cfg/snmpmetric 404 Not Found in 112.03µs[0m
+[Macaron] 2025-09-16 14:42:59: Started GET /api/cfg/snmpmetric for [::1]
+[Macaron] [1;31m2025-09-16 14:42:59: Completed GET /api/cfg/snmpmetric 404 Not Found in 89.217µs[0m
+[Macaron] 2025-09-16 14:43:09: Started GET /api/cfg/snmpmetrics for [::1]
+[Macaron] [1;31m2025-09-16 14:43:09: Completed GET /api/cfg/snmpmetrics 404 Not Found in 108.955µs[0m
+[Macaron] 2025-09-16 14:43:29: Started POST /api/agent/query for [::1]
+[Macaron] [1;31m2025-09-16 14:43:29: Completed POST /api/agent/query 404 Not Found in 121.447µs[0m
+[Macaron] 2025-09-16 14:43:41: Started GET /api/cfg/metric for [::1]
+[Macaron] [4;31m2025-09-16 14:43:41: Completed GET /api/cfg/metric 403 Forbidden in 143.519µs[0m
+[Macaron] 2025-09-16 14:43:49: Started GET /api/cfg/metric for [::1]
+[Macaron] [4;31m2025-09-16 14:43:49: Completed GET /api/cfg/metric 403 Forbidden in 172.062µs[0m
+[Macaron] 2025-09-16 14:43:56: Started GET /api/cfg/metric for [::1]
+[Macaron] [4;31m2025-09-16 14:43:56: Completed GET /api/cfg/metric 403 Forbidden in 133.831µs[0m
+[Macaron] 2025-09-16 14:44:13: Started POST /api/cfg/metric for [::1]
+[Macaron] [4;31m2025-09-16 14:44:13: Completed POST /api/cfg/metric 403 Forbidden in 138.61µs[0m
+[Macaron] 2025-09-16 14:44:19: Started POST /api/cfg/metric for [::1]
+[Macaron] [4;31m2025-09-16 14:44:19: Completed POST /api/cfg/metric 403 Forbidden in 128.951µs[0m
+[Macaron] 2025-09-16 14:44:27: Started POST /api/cfg/metric for [::1]
+[Macaron] [4;31m2025-09-16 14:44:27: Completed POST /api/cfg/metric 403 Forbidden in 165.059µs[0m
+[Macaron] 2025-09-16 14:45:30: Started GET /api/cfg/measurement for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:45:30: Completed GET /api/cfg/measurement 200 OK in 268.383µs[0m
+[Macaron] 2025-09-16 14:45:34: Started GET /api/rt/agent/info/version/ for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:45:34: Completed GET /api/rt/agent/info/version/ 200 OK in 149.78µs[0m
+[Macaron] 2025-09-16 14:45:34: Started GET /api/ai/openai/health for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:45:34: Completed GET /api/ai/openai/health 200 OK in 79.92µs[0m
+[Macaron] 2025-09-16 14:45:34: Started GET /api/rt/device/info for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:45:34: Completed GET /api/rt/device/info 200 OK in 103.524µs[0m
+[Macaron] 2025-09-16 14:45:47: Started GET /api/cfg/measurement for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:45:47: Completed GET /api/cfg/measurement 200 OK in 322.614µs[0m
+[Macaron] 2025-09-16 14:45:48: Started GET /api/cfg/metric for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:45:48: Completed GET /api/cfg/metric 200 OK in 619.127µs[0m
+[Macaron] 2025-09-16 14:45:49: Started POST /api/openai/query for [::1]
+[Macaron] [1;31m2025-09-16 14:45:49: Completed POST /api/openai/query 404 Not Found in 94.426µs[0m
+[Macaron] 2025-09-16 14:45:50: Started GET /api/cfg/measgroup for 127.0.0.1
+[Macaron] [1;32m2025-09-16 14:45:50: Completed GET /api/cfg/measgroup 200 OK in 357.73µs[0m
+[Macaron] 2025-09-16 14:46:27: Started POST /api/ai/openai/chat for [::1]
+[Macaron] [1;32m2025-09-16 14:46:30: Completed POST /api/ai/openai/chat 200 OK in 3.048472692s[0m
